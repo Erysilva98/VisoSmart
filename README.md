@@ -71,6 +71,7 @@ Em outro terminal, execute:
 npm run tunnel
 ```
 
+
 O comando usa o LocalTunnel pela primeira vez via `npx` e mostrará uma URL semelhante a:
 
 ```text
